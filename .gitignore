@@ -1,0 +1,19 @@
+# Environment & secrets
+.env
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local data & vector store
+chroma_db/
+uploaded_pdfs/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+

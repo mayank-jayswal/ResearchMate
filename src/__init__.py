@@ -1,0 +1,2 @@
+"""ResearchMate core RAG package."""
+
